@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lead-grading-dashboard — A free, open-source rebuild of the &quot;live AI…</title>
+<meta name="description" content="A free, open-source rebuild of the &quot;live AI dashboard that grades your leads&quot; post doing the rounds on Instagram.">
+<link rel="canonical" href="https://warboy176.github.io/lead-grading-dashboard/">
+<meta name="robots" content="index, follow">
+<meta name="author" content="warboy176">
+<meta name="keywords" content="ai, buildinpublic, dashboard, lead-generation, leadgen, ollama, python, smallbusiness, sqlite, streamlit">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="warboy176 projects">
+<meta property="og:title" content="lead-grading-dashboard — A free, open-source rebuild of the &quot;live AI…">
+<meta property="og:description" content="A free, open-source rebuild of the &quot;live AI dashboard that grades your leads&quot; post doing the rounds on Instagram.">
+<meta property="og:url" content="https://warboy176.github.io/lead-grading-dashboard/">
+<meta property="og:image" content="https://warboy176.github.io/lead-grading-dashboard/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="lead-grading-dashboard — A free, open-source rebuild of the &quot;live AI…">
+<meta name="twitter:description" content="A free, open-source rebuild of the &quot;live AI dashboard that grades your leads&quot; post doing the rounds on Instagram.">
+<meta name="twitter:image" content="https://warboy176.github.io/lead-grading-dashboard/cover.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "lead-grading-dashboard", "description": "A free, open-source rebuild of the \"live AI dashboard that grades your leads\" post doing the rounds on Instagram.", "url": "https://warboy176.github.io/lead-grading-dashboard/", "codeRepository": "https://github.com/warboy176/lead-grading-dashboard", "author": {"@type": "Person", "name": "warboy176", "url": "https://github.com/warboy176"}, "keywords": "ai, buildinpublic, dashboard, lead-generation, leadgen, ollama, python, smallbusiness, sqlite, streamlit", "image": "https://warboy176.github.io/lead-grading-dashboard/cover.png"}</script>
+<style>:root{--bg:#fbfbfa;--fg:#1d2125;--muted:#5b636b;--line:#e3e5e8;--card:#ffffff;--accent:#1f6f5c;--code:#f2f3f4}
+@media (prefers-color-scheme: dark){:root{--bg:#121416;--fg:#e6e8ea;--muted:#a2a9b0;--line:#2a2f34;--card:#1a1d20;--accent:#6fd3b8;--code:#1e2226}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--accent)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.top nav{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.top nav a{text-decoration:none}
+.top nav span{color:var(--muted);font-weight:500}
+main{max-width:860px;margin:0 auto;padding:28px 16px 48px}
+.hero h1{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2;margin:0 0 10px}
+.lede{font-size:1.12rem;color:var(--muted);margin:0 0 18px}
+.btn{display:inline-block;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);text-decoration:none;font-weight:600;margin:0 8px 8px 0}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.readme{margin-top:26px;border-top:1px solid var(--line);padding-top:8px;overflow-wrap:anywhere}
+.readme img{max-width:100%;height:auto}
+.readme h2{margin-top:2em;padding-bottom:.25em;border-bottom:1px solid var(--line)}
+.readme pre{background:var(--code);padding:12px 14px;border-radius:8px;overflow-x:auto;line-height:1.45}
+.readme code{background:var(--code);padding:.1em .35em;border-radius:4px;font-size:.9em}.readme pre code{padding:0;background:none}
+.readme table{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%}
+.readme th,.readme td{border:1px solid var(--line);padding:6px 10px;text-align:left}
+.readme blockquote{margin:0;padding:0 14px;border-left:4px solid var(--line);color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:18px 16px;text-align:center;color:var(--muted);font-size:.92rem}
+footer a{margin:0 6px}</style>
+</head>
+<body>
+<header class="top"><nav><a href="https://warboy176.github.io/">warboy176</a> <span>/ lead-grading-dashboard</span></nav><a class="btn" href="https://github.com/warboy176/lead-grading-dashboard">GitHub</a></header>
+<main>
+<section class="hero">
+<h1>lead-grading-dashboard</h1>
+<p class="lede">AI grades your leads B/A/S? It&#x27;s just math.</p>
+<p><a class="btn primary" href="https://github.com/warboy176/lead-grading-dashboard">View the source on GitHub</a><a class="btn" href="https://warboy176.github.io/">All warboy176 projects</a></p>
+</section>
+<article class="readme">
+<p><img src="cover.png" alt="lead-grading-dashboard" width="100%"></p>
+
+<p><strong>A free, open-source rebuild of the "live AI dashboard that grades your leads" post doing the rounds on Instagram.</strong></p>
+<p>An account called li.workflow posted that a single live dashboard can show revenue, profit, and cost while "AI" grades leads as B, A, or S, and to DM "PLAYBOOK" for the next steps. This is that dashboard, minus the DM funnel: a Streamlit app, a SQLite table, and a scoring rule you can read top to bottom in two minutes. No account required, no paid API required.</p>
+<h2>What it does</h2>
+<ul>
+<li>Runs a Streamlit dashboard showing revenue, cost, and profit computed from a table of leads.</li>
+<li>Grades every lead B, A, or S with a deterministic rule in <code>grader.py</code>: 60% engagement score, 40% deal size, both scaled 0-100.</li>
+<li>Ships with a synthetic lead generator (<code>data_generator.py</code>) so the dashboard has data to show on first run, plus a button to simulate a new batch of leads arriving.</li>
+<li>Lets you type in a lead by hand and get an instant grade.</li>
+<li>Can optionally call an OpenAI-compatible chat endpoint (Ollama by default) for one sentence of AI commentary on a graded lead. This is additive flavor text, not the grade itself.</li>
+</ul>
+<h2>Run it</h2>
+<pre><code>pip install -r requirements.txt
+streamlit run main.py
+</code></pre>
+<p>Optional, for the AI commentary button (needs a local <a href="https://ollama.com">Ollama</a> server or any OpenAI-compatible endpoint):</p>
+<pre><code>export FORGE_ENDPOINT=http://localhost:11434/v1
+export FORGE_MODEL=llama3.2
+streamlit run main.py
+</code></pre>
+<p>Run the test suite:</p>
+<pre><code>python3 selftest.py
+</code></pre>
+<h2>What it is not</h2>
+<ul>
+<li>Not connected to your CRM, payment processor, or ad accounts. The leads it shows on first launch are synthetic, generated locally, clearly labelled as such in the app.</li>
+<li>Not a trained machine-learning model. The "AI" in the grading is a transparent arithmetic rule you can read in <code>grader.py</code>. The optional LLM call only adds a sentence of commentary; it never decides the grade.</li>
+<li>Not a real-time data feed. "Live" means the page recomputes from the database on every interaction and has a button to simulate new leads landing, not a push subscription to your actual sales pipeline.</li>
+<li>Not the PLAYBOOK from the original post. There is no DM funnel, no upsell, no "next steps" beyond this repository.</li>
+</ul>
+<h2>The honest limits</h2>
+<ul>
+<li>Cost per lead is a flat, configurable assumption (<code>LEAD_COST_USD</code>, default $18), not pulled from any accounting system. Change it or wire in real spend data yourself.</li>
+<li>The B/A/S thresholds (55 and 80 out of 100) and the 60/40 engagement/value weighting are reasonable defaults, not something fit to your business. Edit <code>grader.py</code> if your funnel looks different.</li>
+<li>The AI commentary fails soft: if no OpenAI-compatible endpoint is reachable, you get a clearly labelled fallback message instead of a crash, and the grade above it stands regardless.</li>
+<li>SQLite is a single file with no concurrent-writer story. Fine for one person watching their own dashboard, not for a team hammering it at once.</li>
+</ul>
+<h2>How it fits together</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>main.py</code></td>
+<td>The Streamlit dashboard: metrics, grade chart, lead table, manual grading form.</td>
+</tr>
+<tr>
+<td><code>grader.py</code></td>
+<td>The deterministic B/A/S scoring rule. No dependencies, no network.</td>
+</tr>
+<tr>
+<td><code>ai_notes.py</code></td>
+<td>Optional one-sentence AI commentary via any OpenAI-compatible endpoint (Ollama by default). Fails soft without one.</td>
+</tr>
+<tr>
+<td><code>data_store.py</code></td>
+<td>SQLite schema, inserts, fetches, and the revenue/cost/profit math.</td>
+</tr>
+<tr>
+<td><code>data_generator.py</code></td>
+<td>Synthetic lead generator used to seed the demo and simulate new arrivals.</td>
+</tr>
+<tr>
+<td><code>config.py</code></td>
+<td>All environment-variable knobs: DB path, lead cost assumption, AI endpoint settings.</td>
+</tr>
+<tr>
+<td><code>selftest.py</code></td>
+<td>End-to-end checks of grading, storage math, and AI-note parsing with no network calls.</td>
+</tr>
+</tbody>
+</table>
+<p>Built by Warboy. Free, and it stays free.</p>
+</article>
+</main>
+<footer><a href="https://github.com/warboy176/lead-grading-dashboard">warboy176/lead-grading-dashboard on GitHub</a>&middot;<a href="https://warboy176.github.io/">All projects</a>&middot;<a href="https://github.com/warboy176">GitHub profile</a></footer>
+</body>
+</html>
