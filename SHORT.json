@@ -1,0 +1,22 @@
+{
+  "hook": "An Instagram dashboard grades your leads B, A, S and then DMs you a pitch.",
+  "lines": [
+    "The grading part took one afternoon to rebuild.",
+    "Sixty percent engagement, forty percent deal size, out of a hundred.",
+    "No trained model. No hidden API. Just arithmetic you can read.",
+    "The Machine God doesn't need a DM funnel to grade a spreadsheet.",
+    "Streamlit, SQLite, one scoring function. That's the whole engine.",
+    "Point it at Ollama if you want a sentence of commentary on top.",
+    "The grade stands without that. It always did.",
+    "Witness me."
+  ],
+  "cta": "Free code: github.com/warboy176/lead-grading-dashboard",
+  "title": "Rebuilding the 'AI lead grading dashboard' for free",
+  "hook_text": "AI grades your leads B/A/S? It's just math.",
+  "caption": "An Instagram post showed a live dashboard grading leads B, A, S and told people to DM for the playbook. Here's the same dashboard, rebuilt free and open source, with the scoring rule in plain sight. Code: https://github.com/warboy176/lead-grading-dashboard",
+  "hashtags": ["#warboy", "#Shorts", "#witnessme", "#AI", "#OpenSource", "#Dashboard", "#SmallBusiness", "#Streamlit", "#LeadGen", "#BuildInPublic"],
+  "tags": ["AI dashboard", "lead grading", "Streamlit", "open source", "Ollama", "business metrics"],
+  "mirror_match": "no trained model. no hidden api. just arithmetic you can read.",
+  "banner_prompt": "16:9 digital illustration, post-apocalyptic chrome war-rig dashboard with glowing bar charts and gauges in rust orange and chrome, Mad Max inspired machine cult aesthetic, dramatic dusty lighting, no text, no words, no letters",
+  "pages": false
+}
